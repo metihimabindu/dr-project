@@ -1,0 +1,9 @@
+recorded_at_utc,source,source_file,source_node,destination_node,observed_outage_seconds,destination_response_latency_ms,outcome,environment,cost_status,carbon_status
+2026-11-07T09:26:22.085473+00:00,previously_verified_measurement,live_failover_abrupt_run1.csv,node-A,node-B,9.2319,26.71,success,local Docker testbed,not measured,not measured
+2026-11-07T09:26:22.085496+00:00,previously_verified_measurement,live_failover_abrupt_run2.csv,node-A,node-B,8.9891,12.09,success,local Docker testbed,not measured,not measured
+2026-11-07T09:26:22.085501+00:00,previously_verified_measurement,live_failover_abrupt_run4.csv,node-A,node-B,9.1276,27.81,success,local Docker testbed,not measured,not measured
+2026-11-07T09:35:12.001364+00:00,new_live_measurement,live_failover_abrupt_20261107_150511.csv,node-A,node-B,3.4,11.08,success,local Docker testbed,not measured,not measured
+2026-11-07T09:39:31.454092+00:00,new_live_measurement,live_failover_abrupt_20261107_150931.csv,node-A,node-B,9.122,11.21,success,local Docker testbed,not measured,not measured
+2026-11-07T09:45:21.919006+00:00,new_live_measurement,live_failover_abrupt_20261107_151521.csv,node-A,node-B,9.144,17.6,success,local Docker testbed,not measured,not measured
+2026-11-07T10:32:51.983842+00:00,new_live_measurement,live_failover_abrupt_20261107_160251.csv,node-A,node-B,2.862,13.85,success,local Docker testbed,not measured,not measured
+2026-11-07T10:41:51.153858+00:00,new_live_measurement,live_failover_abrupt_20261107_161151.csv,node-A,node-B,10.218,14.68,success,local Docker testbed,not measured,not measured

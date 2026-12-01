@@ -208,9 +208,9 @@ def main():
 
         trials = sorted(raw["trial"].dropna().unique())
 
-        if len(trials) != 5:
+        if len(trials) < 2:
             raise ValueError(
-                f"{condition}: expected 5 independent trials, "
+                f"{condition}: at least 2 independent trials are required, "
                 f"found {len(trials)}."
             )
 

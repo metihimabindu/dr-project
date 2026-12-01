@@ -1,0 +1,25 @@
+metric,value,notes
+live_failover_abrupt_run1.csv_probe_count,14.0,Probes recorded in this successful trial
+live_failover_abrupt_run1.csv_observed_outage_s,9.2319,First failed probe to first subsequent HTTP 200 from node-B
+live_failover_abrupt_run1.csv_node_B_latency_ms,26.71,Latency of first successful node-B response
+live_failover_abrupt_run2.csv_probe_count,12.0,Probes recorded in this successful trial
+live_failover_abrupt_run2.csv_observed_outage_s,8.9891,First failed probe to first subsequent HTTP 200 from node-B
+live_failover_abrupt_run2.csv_node_B_latency_ms,12.09,Latency of first successful node-B response
+live_failover_abrupt_run4.csv_probe_count,13.0,Probes recorded in this successful trial
+live_failover_abrupt_run4.csv_observed_outage_s,9.1276,First failed probe to first subsequent HTTP 200 from node-B
+live_failover_abrupt_run4.csv_node_B_latency_ms,27.81,Latency of first successful node-B response
+successful_failover_trials,3.0,Only trials with a recorded node-B recovery
+mean_observed_outage_s,9.1162,Arithmetic mean across successful trials
+median_observed_outage_s,9.1276,Median across successful trials
+minimum_observed_outage_s,8.9891,Minimum across successful trials
+maximum_observed_outage_s,9.2319,Maximum across successful trials
+measurement_lab-app1-1_mean_cpu_percent,1.8467,Mean of 30 recorded samples; separate run
+measurement_lab-app1-1_mean_memory_percent,0.611,Mean of 30 recorded samples; separate run
+measurement_lab-app2-1_mean_cpu_percent,1.944,Mean of 30 recorded samples; separate run
+measurement_lab-app2-1_mean_memory_percent,0.626,Mean of 30 recorded samples; separate run
+measurement_lab-prometheus-1_mean_cpu_percent,1.0677,Mean of 30 recorded samples; separate run
+measurement_lab-prometheus-1_mean_memory_percent,0.8057,Mean of 30 recorded samples; separate run
+measurement_lab-router-1_mean_cpu_percent,1.2117,Mean of 30 recorded samples; separate run
+measurement_lab-router-1_mean_memory_percent,0.089,Mean of 30 recorded samples; separate run
+controller_log_observations,154.0,Cumulative log; may include multiple runs
+controller_log_route_updates,33.0,Cumulative count; not necessarily one run

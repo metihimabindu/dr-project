@@ -1,0 +1,9 @@
+service,priority,load,home_zone,selected_zone,selected_region,topsis_score,status
+Payment,Critical,20,A,B,Singapore,0.689078,RANKED
+Login,Critical,10,A,B,Singapore,0.689078,RANKED
+Orders,Critical,25,B,A,Mumbai,0.746712,RANKED
+Search,Important,30,B,A,Mumbai,0.538605,RANKED
+Notifications,Important,15,C,A,Mumbai,0.572806,RANKED
+Reports,Normal,20,C,D,Oregon,0.78716,RANKED
+Analytics,Normal,25,D,C,Frankfurt,0.755755,RANKED
+Recommendations,Normal,20,D,C,Frankfurt,0.755755,RANKED

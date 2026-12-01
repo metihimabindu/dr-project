@@ -1,0 +1,6 @@
+trial,probes,outage_seconds,first_node_b_latency_ms,successful
+live_failover_abrupt_20261107_150511.csv,11,3.3997,11.08,True
+live_failover_abrupt_20261107_150931.csv,11,9.1218,11.21,True
+live_failover_abrupt_20261107_151521.csv,11,9.1439,17.6,True
+live_failover_abrupt_20261107_160251.csv,8,2.8618,13.85,True
+live_failover_abrupt_20261107_161151.csv,12,10.2176,14.68,True

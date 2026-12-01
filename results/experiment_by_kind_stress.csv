@@ -1,34 +1,34 @@
 method,zone_down,two_zones_down,cpu_overload,network_loss,metric
-Random zone,80.4,54.7,100.0,100.0,weighted availability %
-Cheapest zone,80.4,53.8,100.0,100.0,weighted availability %
-Cost-only recovery,80.4,53.8,100.0,100.0,weighted availability %
-Carbon-only recovery,80.4,53.8,100.0,100.0,weighted availability %
-Base paper Eq.1 (equal weights),80.4,53.8,100.0,100.0,weighted availability %
-TOPSIS,80.4,55.6,100.0,100.0,weighted availability %
-TOPSIS + look-ahead,80.4,55.6,100.0,100.0,weighted availability %
-TOPSIS without cost,80.4,55.6,100.0,100.0,weighted availability %
-TOPSIS without carbon,80.4,55.6,100.0,100.0,weighted availability %
-TOPSIS without cost and carbon,80.4,55.6,100.0,100.0,weighted availability %
-TOPSIS + look-ahead + feedback,80.4,55.6,100.0,100.0,weighted availability %
-Random zone,42.6,48.7,,48.6,critical recovery s
-Cheapest zone,43.2,47.2,,35.9,critical recovery s
-Cost-only recovery,43.2,47.2,,35.9,critical recovery s
-Carbon-only recovery,43.2,47.2,,35.9,critical recovery s
-Base paper Eq.1 (equal weights),43.2,47.2,,41.1,critical recovery s
-TOPSIS,38.7,46.9,,39.8,critical recovery s
-TOPSIS + look-ahead,38.7,46.9,,39.8,critical recovery s
-TOPSIS without cost,38.7,46.9,,39.8,critical recovery s
-TOPSIS without carbon,38.7,46.9,,39.8,critical recovery s
-TOPSIS without cost and carbon,38.7,46.9,,39.8,critical recovery s
-TOPSIS + look-ahead + feedback,38.7,45.3,,37.5,critical recovery s
-Random zone,26.38,23.32,33.55,27.34,carbon g / load unit
-Cheapest zone,26.45,23.45,29.3,21.77,carbon g / load unit
-Cost-only recovery,26.45,23.45,29.3,21.77,carbon g / load unit
-Carbon-only recovery,26.45,22.98,29.3,21.77,carbon g / load unit
-Base paper Eq.1 (equal weights),27.7,23.45,33.55,29.13,carbon g / load unit
-TOPSIS,26.99,25.29,29.3,27.79,carbon g / load unit
-TOPSIS + look-ahead,26.99,25.29,29.3,27.79,carbon g / load unit
-TOPSIS without cost,26.99,25.29,29.3,27.79,carbon g / load unit
-TOPSIS without carbon,29.27,25.29,33.55,30.74,carbon g / load unit
-TOPSIS without cost and carbon,29.27,25.29,33.55,30.74,carbon g / load unit
-TOPSIS + look-ahead + feedback,27.11,24.72,29.3,25.52,carbon g / load unit
+Random zone,78.0,53.9,99.7,96.3,weighted availability %
+Cheapest zone,78.4,53.2,99.7,96.3,weighted availability %
+Cost-only recovery,78.4,53.2,99.7,96.3,weighted availability %
+Carbon-only recovery,78.4,54.2,99.7,96.3,weighted availability %
+Base paper Eq.1 (equal weights),77.6,53.0,99.7,96.3,weighted availability %
+TOPSIS,77.6,53.6,99.7,96.3,weighted availability %
+TOPSIS + look-ahead,78.4,54.9,99.7,96.3,weighted availability %
+TOPSIS without cost,78.4,54.9,99.7,96.3,weighted availability %
+TOPSIS without carbon,78.4,54.9,99.7,96.3,weighted availability %
+TOPSIS without cost and carbon,78.4,54.9,99.7,96.3,weighted availability %
+TOPSIS + look-ahead + feedback,78.4,54.9,99.7,96.3,weighted availability %
+Random zone,44.4,42.7,,41.4,critical recovery s
+Cheapest zone,44.5,43.2,,38.1,critical recovery s
+Cost-only recovery,44.5,43.2,,38.1,critical recovery s
+Carbon-only recovery,44.5,43.2,,38.1,critical recovery s
+Base paper Eq.1 (equal weights),45.7,43.7,,39.4,critical recovery s
+TOPSIS,42.9,41.9,,39.3,critical recovery s
+TOPSIS + look-ahead,41.7,41.7,,39.3,critical recovery s
+TOPSIS without cost,41.7,41.7,,39.3,critical recovery s
+TOPSIS without carbon,41.7,41.7,,39.3,critical recovery s
+TOPSIS without cost and carbon,41.7,41.7,,39.3,critical recovery s
+TOPSIS + look-ahead + feedback,41.8,40.5,,38.5,critical recovery s
+Random zone,27.89,24.25,31.52,27.83,carbon g / load unit
+Cheapest zone,26.82,23.8,29.26,24.79,carbon g / load unit
+Cost-only recovery,26.82,23.8,29.26,24.79,carbon g / load unit
+Carbon-only recovery,26.82,23.32,29.26,24.77,carbon g / load unit
+Base paper Eq.1 (equal weights),29.04,23.87,33.55,29.34,carbon g / load unit
+TOPSIS,28.39,25.4,29.26,29.12,carbon g / load unit
+TOPSIS + look-ahead,28.19,25.24,29.26,29.12,carbon g / load unit
+TOPSIS without cost,28.19,25.24,29.26,29.13,carbon g / load unit
+TOPSIS without carbon,30.1,25.25,33.55,30.84,carbon g / load unit
+TOPSIS without cost and carbon,30.1,25.25,33.55,30.84,carbon g / load unit
+TOPSIS + look-ahead + feedback,27.68,25.05,29.26,27.34,carbon g / load unit
