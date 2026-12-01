@@ -1,0 +1,8 @@
+timestamp,failed_node,recovered,recovery_time_seconds
+2026-11-06T10:49:28,node-A,True,10.5368
+2026-11-06T10:51:27,node-A,True,0.486
+2026-11-06T10:52:51,node-A,True,0.3508
+2026-11-06T10:53:27,node-A,True,0.3509
+2026-11-06T10:54:20,node-A,True,0.4455
+2026-11-06T10:55:10,node-A,True,0.4501
+2026-11-06T17:20:44,node-A,True,3.0992
